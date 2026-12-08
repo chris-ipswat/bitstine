@@ -1,0 +1,11 @@
+{
+  "name": "Bitstine",
+  "short_name": "Bitstine",
+  "icons": [
+    { "src": "/assets/favicon.svg", "type": "image/svg+xml", "sizes": "any" },
+    { "src": "/assets/icon-180.png", "type": "image/png", "sizes": "180x180" }
+  ],
+  "theme_color": "#061226",
+  "background_color": "#061226",
+  "display": "browser"
+}

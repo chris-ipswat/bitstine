@@ -1,0 +1,16 @@
+{
+  "$schema": "https://unpkg.com/wrangler@latest/config-schema.json",
+  "name": "bitstine",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    // Serves home-internet.html at /home-internet; links to the .html name redirect there
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+  // Uncomment once bitstine.ai is on this Cloudflare account:
+  // "routes": [
+  //   { "pattern": "bitstine.ai", "custom_domain": true },
+  //   { "pattern": "www.bitstine.ai", "custom_domain": true }
+  // ]
+}
